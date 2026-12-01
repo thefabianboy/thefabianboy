@@ -1,3 +1,5 @@
+**Deutsch** · [English](README.en.md)
+
 # Hi, ich bin Fabian 👋
 
 **Webentwicklung · FiveM · Integrationen & Automatisierung**
@@ -155,3 +157,15 @@ Hier sind außerdem ältere Lernprojekte und Forks zu finden. Forks sind über G
 ---
 
 Danke fürs Vorbeischauen!
+
+## 🌐 Website & Kontakt
+
+- **Website:** [F&J Studios](https://fjstudios.dev)
+- **Discord:** `thefabianboy`
+
+## 📊 GitHub
+
+[![GitHub Follower](https://img.shields.io/github/followers/thefabianboy?style=flat&label=Follower)](https://github.com/thefabianboy?tab=followers)
+[![GitHub Sterne](https://img.shields.io/github/stars/thefabianboy?style=flat&label=Sterne)](https://github.com/thefabianboy?tab=repositories)
+
+Die Kennzahlen beziehen sich auf öffentlich verfügbare GitHub-Daten und bilden meine Arbeit in privaten Repositories nicht vollständig ab.
